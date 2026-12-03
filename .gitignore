@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+
+server.js.backup
+README-*
+
+server.js.backup
+README-*
+
+*.backup

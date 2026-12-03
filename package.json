@@ -1,0 +1,20 @@
+{
+  "name": "kirilenko-stroy-orders",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт Кириленко-Строй с отправкой заявок в Telegram",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "get-chat-id": "node get-chat-id.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0"
+  }
+}
